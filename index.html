@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14161c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fitness">
+  <title>Fitness – Suivi d’entraînement</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="back" class="icon-btn" hidden aria-label="Retour">‹</button>
+    <h1 id="title">Fitness</h1>
+    <a href="#/reglages" class="icon-btn" aria-label="Réglages">⚙︎</a>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="timer" class="timer" hidden>
+    <div class="timer-bar"><div id="timer-bar"></div></div>
+    <div class="timer-body">
+      <div><div class="muted small">Repos</div><div id="timer-time" class="timer-time">1:00</div></div>
+      <button id="timer-add" class="btn">+15 s</button>
+      <button id="timer-skip" class="btn primary">Passer</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <nav id="tabs" class="tabs">
+    <a href="#/seance" data-tab="seance"><span>⏱</span>Séance</a>
+    <a href="#/programmes" data-tab="programmes"><span>📋</span>Programmes</a>
+    <a href="#/machines" data-tab="machines"><span>🏋️</span>Machines</a>
+    <a href="#/historique" data-tab="historique"><span>📅</span>Historique</a>
+    <a href="#/progres" data-tab="progres"><span>📈</span>Progrès</a>
+  </nav>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
